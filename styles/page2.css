@@ -1,0 +1,345 @@
+/* Course detail hero */
+.course-hero {
+  padding-top: 3rem;
+  padding-bottom: 7rem;
+}
+
+@media (max-width: 991px) {
+  .course-hero {
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .course-hero {
+    padding-top: 4rem;
+    padding-bottom: 5rem;
+  }
+}
+
+/* Two-column layout — hero overlaps the content section on desktop */
+@media (min-width: 992px) {
+  #two-col-section {
+    margin-top: -60px;
+    position: relative;
+    z-index: 5;
+  }
+
+  .left-col {
+    margin-top: 0 !important;
+  }
+
+  .right-col {
+    margin-top: -152px !important;
+  }
+}
+
+@media (max-width: 991px) {
+  #two-col-section {
+    margin-top: -30px;
+    position: relative;
+    z-index: 5;
+  }
+
+  .left-col,
+  .right-col {
+    margin-top: 0 !important;
+  }
+}
+
+.horizontal {
+  margin-top: 0;
+  margin-bottom: 0;
+  position: relative;
+  z-index: 0;
+  border-color: var(--color-gray-200);
+}
+
+/* Course tabs — the nav strip above the tab content */
+.course-tabs .nav-link {
+  position: relative;
+  font-size: var(--font-size-base);
+  color: var(--color-text-dark) !important;
+  padding-bottom: 20px;
+}
+
+.course-tabs .nav-link:hover,
+.course-tabs .nav-link.active {
+  color: var(--color-brand) !important;
+  text-decoration: none;
+}
+
+/* wrapper */
+.nav-lb-tab-wrapper {
+  position: relative;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* scrollable nav — indicator is positioned relative to this */
+.nav-lb-tab {
+  position: relative;
+  gap: 8px;
+}
+
+/* The moving underline drawn on top of the hr */
+.course-tabs-indicator {
+  position: absolute;
+  bottom: 0;
+  height: 1px;
+  background-color: var(--color-brand);
+  transition:
+    left 0.2s ease,
+    width 0.2s ease;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* navtab */
+@media (max-width: 991px) {
+  .nav-lb-tab {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .nav-lb-tab::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-lb-tab .nav-item {
+    flex-shrink: 0;
+  }
+}
+
+/* Outline button used in the "What's Included" card */
+.btn-outline {
+  color: var(--color-brand);
+  border-color: var(--color-brand);
+  background-color: transparent;
+}
+
+.btn-outline:hover,
+.btn-outline:active {
+  color: var(--color-white);
+  background-color: var(--color-brand);
+  border-color: var(--color-brand);
+}
+
+.btn-outline:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+/* All tab panes use Inter */
+.tab-pane#contents .list-group-item > a.h4,
+.tab-pane#contents .list-group-item .fs-5,
+.tab-pane#contents .list-group-item a > span:last-child,
+.tab-pane#description h3,
+.tab-pane#description h4,
+.tab-pane#description p,
+.tab-pane#description span,
+.tab-pane#reviews h3,
+.tab-pane#reviews h4,
+.tab-pane#reviews p,
+.tab-pane#transcript h3,
+.tab-pane#transcript h4,
+.tab-pane#transcript h4 a,
+.tab-pane#transcript p,
+.tab-pane#faq h3,
+.tab-pane#faq h4,
+.tab-pane#faq p {
+  font-family: var(--font-base);
+}
+
+/* h3 is the same across all tabs */
+.tab-pane#description h3,
+.tab-pane#reviews h3,
+.tab-pane#transcript h3,
+.tab-pane#faq h3 {
+  font-size: var(--font-size-lg) !important;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+
+/* h4 is the same across all tabs */
+.tab-pane#description h4,
+.tab-pane#reviews h4,
+.tab-pane#transcript h4,
+.tab-pane#faq h4 {
+  font-size: var(--font-size-md) !important;
+  font-weight: 600;
+  color: var(--color-text-dark);
+}
+
+/* body text is the same across all tabs */
+.tab-pane#description p,
+.tab-pane#description span,
+.tab-pane#reviews p,
+.tab-pane#transcript p,
+.tab-pane#faq p {
+  font-size: var(--font-size-base) !important;
+  color: var(--color-text-body);
+  line-height: 1.65;
+}
+
+/* per-tab overrides below */
+
+.tab-pane#reviews h4 span.text-muted {
+  font-size: var(--font-size-sm) !important;
+  font-weight: 400;
+}
+
+.tab-pane#transcript h4 a {
+  font-size: var(--font-size-md) !important;
+  font-weight: 500;
+  color: var(--color-brand) !important;
+  text-decoration: none;
+}
+
+.tab-pane#faq h4 {
+  transition: color 0.2s ease;
+}
+
+/* Contents tab — accordion-style lesson list */
+.tab-pane#contents .list-group-item > a.h4 {
+  font-size: var(--font-size-md) !important;
+  font-weight: 600;
+  color: var(--color-text-dark);
+  transition: color 0.2s ease;
+}
+
+.tab-pane#contents .list-group-item > a.h4:hover {
+  color: var(--color-brand);
+}
+
+.tab-pane#contents .list-group-item .fs-5 {
+  font-size: var(--font-size-base) !important;
+  font-weight: 400;
+  color: var(--color-text-body);
+}
+
+/* duration shown on the right of each lesson row */
+.tab-pane#contents .list-group-item a > span:last-child {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-subtle);
+}
+
+.tab-pane#contents .collapse {
+  transition: height 0.3s ease;
+}
+
+/* chevron flips when the section opens */
+.tab-pane#contents
+  .list-group-item
+  > a[aria-expanded="true"]
+  .chevron-arrow
+  svg {
+  transform: rotate(180deg);
+  transition: transform 0.3s ease;
+}
+
+.tab-pane#contents
+  .list-group-item
+  > a[aria-expanded="false"]
+  .chevron-arrow
+  svg,
+.tab-pane#contents .list-group-item > a .chevron-arrow svg {
+  transform: rotate(0deg);
+  transition: transform 0.3s ease;
+}
+
+/* highlight the whole row on hover for unlocked lessons */
+.tab-pane#contents .list-group-item a:hover .fs-5,
+.tab-pane#contents .list-group-item a:hover span[data-feather="play"],
+.tab-pane#contents .list-group-item a:hover .icon-shape,
+.tab-pane#contents .list-group-item a:hover > span:last-child,
+.tab-pane#contents .list-group-item:not(.disabled) > a:hover {
+  color: var(--color-brand) !important;
+}
+
+.tab-pane#contents .list-group-item:not(.disabled) > a {
+  transition: color 0.2s ease;
+}
+
+/* Utility class */
+.icon-shape svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.btn-brand {
+  background-color: var(--color-brand);
+}
+
+.text-brand {
+  color: var(--color-brand);
+}
+
+.nav-item {
+  margin-top: 8px;
+  color: var(--color-text-muted) !important;
+}
+
+.nav-item .nav-link {
+  color: var(--color-text-muted) !important;
+}
+
+/*  */
+.btn-primary-custom {
+  background-color: var(--color-brand) !important;
+  opacity: 0.9;
+  transition: opacity 0.25s ease;
+}
+
+.btn-primary-custom:hover {
+  opacity: 1;
+}
+
+/* Play button — white bg + brand icon by default, inverts on hover */
+.btn-play {
+  background-color: #fff !important;
+  transition: background-color 0.25s ease;
+}
+
+.btn-play svg {
+  stroke: var(--color-brand);
+  transition: stroke 0.25s ease;
+}
+
+.btn-play svg * {
+  stroke: var(--color-brand);
+  transition: stroke 0.25s ease;
+}
+
+.btn-play:hover {
+  background-color: var(--color-brand) !important;
+}
+
+.btn-play:hover svg {
+  stroke: #fff !important;
+}
+
+.btn-play:hover svg * {
+  stroke: #fff !important;
+}
+
+/* navtab */
+@media (max-width: 991px) {
+  .nav-lb-tab {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .nav-lb-tab::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-lb-tab .nav-item {
+    flex-shrink: 0;
+  }
+}

@@ -1,0 +1,2850 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <!-- Style Sheet Link -->
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/page2.css" />
+    <title>Geeks React</title>
+    <link rel="icon" href="/assets/logo_title.png" type="image/png" />
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <header class="bg-white">
+      <nav class="navbar navbar-expand-lg container-fluid px-1">
+        <!-- Logo -->
+        <a class="ms-2 me-3" href="/">
+          <img src="assets/logo_geeks.svg" alt="Geeks Logo" />
+        </a>
+
+        <!-- Links -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav me-5 mb-2 mb-lg-0">
+            <!-- Browse Dropdown -->
+            <li class="nav-item dropdown nav-hover-dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button">
+                Browse <i class="fa-solid fa-angle-down ms-1"></i>
+              </a>
+              <ul class="dropdown-menu shadow-sm border-0">
+                <!-- Web Development submenu -->
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item dropdown-toggle me-3" href="#"
+                    >Web Development</a
+                  >
+                  <ul class="dropdown-menu shadow-sm border-0">
+                    <li><a class="dropdown-item" href="#">Bootstrap</a></li>
+                    <li><a class="dropdown-item" href="#">React</a></li>
+                    <li><a class="dropdown-item" href="#">GraphQl</a></li>
+                    <li><a class="dropdown-item" href="#">Gatsby</a></li>
+                    <li><a class="dropdown-item" href="#">Grunt</a></li>
+                    <li><a class="dropdown-item" href="#">Svelte</a></li>
+                    <li><a class="dropdown-item" href="#">Meteor</a></li>
+                    <li><a class="dropdown-item" href="#">HTML5</a></li>
+                    <li><a class="dropdown-item" href="#">Angular</a></li>
+                  </ul>
+                </li>
+                <!-- Design submenu -->
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item dropdown-toggle" href="#">Design</a>
+                  <ul class="dropdown-menu shadow-sm border-0">
+                    <li>
+                      <a class="dropdown-item" href="#">Graphic Design</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item" href="#">UX / UI Design</a>
+                    </li>
+                    <li><a class="dropdown-item" href="#">Figma</a></li>
+                    <li><a class="dropdown-item" href="#">Adobe XD</a></li>
+                    <li><a class="dropdown-item" href="#">Sketch</a></li>
+                    <li><a class="dropdown-item" href="#">Photoshop</a></li>
+                    <li><a class="dropdown-item" href="#">Illustrator</a></li>
+                  </ul>
+                </li>
+                <li><a class="dropdown-item" href="#">Mobile App</a></li>
+                <li><a class="dropdown-item" href="#">IT &amp; Software</a></li>
+                <li><a class="dropdown-item" href="#">Marketing</a></li>
+                <li><a class="dropdown-item" href="#">Music</a></li>
+                <li><a class="dropdown-item" href="#">Life Style</a></li>
+                <li><a class="dropdown-item" href="#">Business</a></li>
+                <li><a class="dropdown-item" href="#">Photography</a></li>
+              </ul>
+            </li>
+
+            <!-- Landing Dropdown -->
+            <li class="nav-item dropdown nav-hover-dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button">
+                Landing <i class="fa-solid fa-angle-down ms-1"></i>
+              </a>
+              <ul class="dropdown-menu shadow-sm border-0">
+                <!-- SaaS submenu -->
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item" href="#"> Home Abroad </a>
+                </li>
+                <!-- App submenu -->
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item me-3" href="#">
+                    Home Learning Platform
+                  </a>
+                </li>
+                <li><a class="dropdown-item" href="#">Home Mentor</a></li>
+                <li><a class="dropdown-item" href="#">Home Education</a></li>
+                <li><a class="dropdown-item" href="#">Home Academy</a></li>
+                <li><a class="dropdown-item" href="#">Home Courses</a></li>
+                <li><a class="dropdown-item" href="#">Home SaaS</a></li>
+                <hr class="mx-3" role="separator" />
+                <li><a class="dropdown-item" href="#">Lead Course</a></li>
+                <li><a class="dropdown-item" href="#">Request Access</a></li>
+                <li><a class="dropdown-item" href="#">Job Listing</a></li>
+              </ul>
+            </li>
+
+            <!-- Pages Dropdown -->
+            <li class="nav-item dropdown nav-hover-dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button">
+                Pages <i class="fa-solid fa-angle-down ms-1"></i>
+              </a>
+              <ul class="dropdown-menu shadow-sm border-0">
+                <!-- Specializations submenu -->
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item dropdown-toggle" href="#"
+                    >Specializations</a
+                  >
+                  <ul class="dropdown-menu shadow-sm border-0">
+                    <li><a class="dropdown-item" href="#">Data Science</a></li>
+                    <li>
+                      <a class="dropdown-item" href="#">Machine Learning</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item" href="#">Cloud Computing</a>
+                    </li>
+                    <li><a class="dropdown-item" href="#">Cybersecurity</a></li>
+                  </ul>
+                </li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="#">About Us</a></li>
+                <li><a class="dropdown-item" href="#">Pricing</a></li>
+                <li><a class="dropdown-item" href="#">Blog</a></li>
+                <li><a class="dropdown-item" href="#">Contact</a></li>
+                <li><a class="dropdown-item" href="#">FAQs</a></li>
+              </ul>
+            </li>
+
+            <!-- Accounts Dropdown -->
+            <li class="nav-item dropdown nav-hover-dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button">
+                Accounts <i class="fa-solid fa-angle-down ms-1"></i>
+              </a>
+              <ul class="dropdown-menu shadow-sm border-0">
+                <!-- Student submenu -->
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item dropdown-toggle" href="#">Student</a>
+                  <ul class="dropdown-menu shadow-sm border-0">
+                    <li><a class="dropdown-item" href="#">Dashboard</a></li>
+                    <li><a class="dropdown-item" href="#">My Courses</a></li>
+                    <li><a class="dropdown-item" href="#">Certificates</a></li>
+                  </ul>
+                </li>
+                <!-- Instructor submenu -->
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item dropdown-toggle" href="#"
+                    >Instructor</a
+                  >
+                  <ul class="dropdown-menu shadow-sm border-0">
+                    <li><a class="dropdown-item" href="#">Dashboard</a></li>
+                    <li><a class="dropdown-item" href="#">My Courses</a></li>
+                    <li><a class="dropdown-item" href="#">Earnings</a></li>
+                    <li><a class="dropdown-item" href="#">Reviews</a></li>
+                  </ul>
+                </li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="#">Sign In</a></li>
+                <li><a class="dropdown-item" href="#">Sign Up</a></li>
+                <li><a class="dropdown-item" href="#">Forgot Password</a></li>
+              </ul>
+            </li>
+
+            <!-- More (...) Dropdown -->
+            <li class="nav-item dropdown nav-hover-dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button">
+                <i class="fa-solid fa-ellipsis"></i>
+              </a>
+              <ul class="dropdown-menu shadow-sm border-0">
+                <li><a class="dropdown-item" href="#">Help Center</a></li>
+                <li><a class="dropdown-item" href="#">Community</a></li>
+                <li><a class="dropdown-item" href="#">Teach on Geeks</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="#">Accessibility</a></li>
+              </ul>
+            </li>
+          </ul>
+
+          <!-- Search bar -->
+          <form class="d-flex me-5 position-relative">
+            <i
+              data-feather="search"
+              class="position-absolute"
+              style="
+                top: 50%;
+                left: 10px;
+                transform: translateY(-50%);
+                pointer-events: none;
+              "
+            ></i>
+            <input
+              class="form-control ps-5"
+              type="search"
+              placeholder="Search Courses"
+            />
+          </form>
+        </div>
+
+        <!-- Links - Right side -->
+        <div class="d-flex align-items-center gap-4 me-2">
+          <!-- Light/Dark Mode -->
+          <div class="dropdown nav-hover-dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button">
+              <i data-feather="sun"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0">
+              <li>
+                <a class="dropdown-item" href="#">
+                  <i data-feather="sun" class="me-2"></i> Light
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">
+                  <i data-feather="moon" class="me-2"></i> Dark
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">
+                  <i class="fa-solid fa-circle-half-stroke me-2"></i> Auto
+                </a>
+              </li>
+            </ul>
+          </div>
+          <!-- Notification -->
+          <div class="dropdown nav-hover-dropdown position-relative">
+            <a class="nav-link nav-icon dropdown-toggle" href="#" role="button">
+              <i data-feather="bell"></i>
+              <span class="notification-badge"></span>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0">
+              <li>
+                <a class="dropdown-item" href="#">New course available</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">Assignment submitted</a>
+              </li>
+              <li><a class="dropdown-item" href="#">Profile updated</a></li>
+            </ul>
+          </div>
+
+          <!-- Profile Image -->
+          <div class="dropdown nav-hover-dropdown position-relative">
+            <a href="#" class="d-block" role="button">
+              <img
+                class="profile-img dropdown-toggle"
+                src="assets/profile-img.jpg"
+                alt="Profile"
+              />
+              <span class="profile-badge"></span>
+            </a>
+
+            <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0">
+              <li>
+                <a class="dropdown-item" href="#">
+                  <i data-feather="user" class="me-2"></i> Profile
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">
+                  <i data-feather="star" class="me-2"></i> Subscription
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">
+                  <i data-feather="settings" class="me-2"></i> Settings
+                </a>
+              </li>
+              <li><hr class="dropdown-divider" /></li>
+              <li>
+                <a class="dropdown-item" href="#">
+                  <i data-feather="log-out" class="me-2"></i> Sign Out
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Toggler -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main">
+      <!-- ── Hero Section ── -->
+      <section class="bg-primary course-hero">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-12 col-lg-7">
+              <div>
+                <h1 class="text-white display-4 fw-semibold">
+                  Getting Started with JavaScript
+                </h1>
+
+                <p class="text-white mb-3 lead fw-semibold">
+                  JavaScript is the popular programming language which powers
+                  web pages and web applications. This course will get you
+                  started coding in JavaScript.
+                </p>
+
+                <div class="d-flex align-items-center flex-nowrap gap-2 mt-5">
+                  <div class="d-flex align-items-center gap-3 flex-nowrap">
+                    <!-- Bookmark -->
+                    <a
+                      class="bookmark text-white text-decoration-none"
+                      title="Add to bookmark"
+                      href="/"
+                    >
+                      <i data-feather="bookmark" class="text-white-50 me-1"></i>
+                      Bookmark
+                    </a>
+                    <!-- Enrolled Users -->
+                    <span class="text-white">
+                      <i data-feather="user" class="text-white-50"></i>
+                      1200 Enrolled
+                    </span>
+                    <!-- Ratings -->
+                    <div class="d-flex align-items-center gap-1">
+                      <span class="text-warning" style="font-size: 10px">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                      </span>
+                      <small class="text-white">(140)</small>
+                    </div>
+                  </div>
+
+                  <!-- Level — separate, still hides on mobile -->
+                  <div class="d-none d-md-flex align-items-center text-white">
+                    <i class="bi bi-bar-chart-line-fill text-white me-1"></i>
+                    <small>Intermediate</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Two-column content + sidebar -->
+      <section class="pb-5" id="two-col-section">
+        <div class="container">
+          <div class="row">
+            <!-- Left: Tab Card -->
+            <div class="mt-4 mb-4 mb-lg-0 col-lg-8 col-sm-12 left-col">
+              <div class="card">
+                <!-- Navigation Tab -->
+                <div class="nav-lb-tab-wrapper">
+                  <div class="nav-lb-tab nav course-tabs" role="tablist">
+                    <div class="nav-item">
+                      <a
+                        class="nav-link text-muted fw-semibold active"
+                        href="#contents"
+                        data-bs-toggle="tab"
+                        role="tab"
+                        >Contents</a
+                      >
+                    </div>
+                    <div class="nav-item">
+                      <a
+                        class="nav-link text-muted fw-semibold"
+                        href="#description"
+                        data-bs-toggle="tab"
+                        role="tab"
+                        >Description</a
+                      >
+                    </div>
+                    <div class="nav-item">
+                      <a
+                        class="nav-link text-muted fw-semibold"
+                        href="#reviews"
+                        data-bs-toggle="tab"
+                        role="tab"
+                        >Reviews</a
+                      >
+                    </div>
+                    <div class="nav-item">
+                      <a
+                        class="nav-link text-muted fw-semibold"
+                        href="#transcript"
+                        data-bs-toggle="tab"
+                        role="tab"
+                        >Transcript</a
+                      >
+                    </div>
+                    <div class="nav-item">
+                      <a
+                        class="nav-link text-muted fw-semibold"
+                        href="#faq"
+                        data-bs-toggle="tab"
+                        role="tab"
+                        >FAQ</a
+                      >
+                    </div>
+                    <div class="course-tabs-indicator"></div>
+                  </div>
+                  <hr class="horizontal" />
+                </div>
+                <div class="card-body p-0">
+                  <div class="tab-content">
+                    <!-- CONTENTS TAB -->
+                    <div
+                      class="tab-pane fade show active pb-4 pt-3 px-4"
+                      id="contents"
+                      role="tabpanel"
+                    >
+                      <div class="accordion">
+                        <ul class="list-group list-group-flush">
+                          <!-- Section 1: Introduction to JavaScript -->
+                          <li class="list-group-item px-0">
+                            <a
+                              class="d-flex align-items-center text-inherit text-decoration-none h4 mb-0"
+                              data-bs-toggle="collapse"
+                              href="#section1"
+                              aria-expanded="true"
+                            >
+                              <div class="me-auto">
+                                Introduction to JavaScript
+                              </div>
+                              <span class="chevron-arrow ms-4"
+                                ><i data-feather="chevron-down"></i
+                              ></span>
+                            </a>
+                            <div id="section1" class="collapse show">
+                              <ul class="list-group py-4">
+                                <li class="list-group-item px-0 py-1 border-0">
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                  >
+                                    <div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="play"></i
+                                      ></span>
+                                      <span class="fs-5">Introduction</span>
+                                    </div>
+                                    <span>1m 7s</span>
+                                  </a>
+                                </li>
+                                <li class="list-group-item px-0 py-1 border-0">
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                  >
+                                    <div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="play"></i
+                                      ></span>
+                                      <span class="fs-5"
+                                        >Installing Development Software</span
+                                      >
+                                    </div>
+                                    <span>3m 11s</span>
+                                  </a>
+                                </li>
+                                <li class="list-group-item px-0 py-1 border-0">
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                  >
+                                    <div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="play"></i
+                                      ></span>
+                                      <span class="fs-5"
+                                        >Hello World Project from GitHub</span
+                                      >
+                                    </div>
+                                    <span>2m 33s</span>
+                                  </a>
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                  >
+                                    <div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i
+                                      ></span>
+                                      <span class="fs-5"
+                                        >Our Sample Website</span
+                                      >
+                                    </div>
+                                    <span>2m 15s</span>
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+
+                          <!-- Section 2: JavaScript Beginning -->
+                          <li class="list-group-item px-0">
+                            <a
+                              class="d-flex align-items-center text-inherit text-decoration-none h4 mb-0"
+                              data-bs-toggle="collapse"
+                              href="#section2"
+                              aria-expanded="false"
+                            >
+                              <div class="me-auto">JavaScript Beginning</div>
+                              <span class="chevron-arrow ms-4"
+                                ><i data-feather="chevron-down"></i
+                              ></span>
+                            </a>
+                            <div id="section2" class="collapse">
+                              <ul class="list-group py-4">
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                  >
+                                    <div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Introduction</span>
+                                    </div>
+                                    <span>1m 41s</span>
+                                  </a>
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                  >
+                                    <div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Adding JavaScript Code to a Web
+                                        Page</span
+                                      >
+                                    </div>
+                                    <span>3m 39s</span>
+                                  </a>
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                  >
+                                    <div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Working with JavaScript Files</span
+                                      >
+                                    </div>
+                                    <span>6m 18s</span>
+                                  </a>
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                  >
+                                    <div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Formatting Code</span>
+                                    </div>
+                                    <span>2m 18s</span>
+                                  </a>
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                  >
+                                    <div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Detecting and Fixing Errors</span
+                                      >
+                                    </div>
+                                    <span>3m 14s</span>
+                                  </a>
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                  >
+                                    <div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Case Sensitivity</span
+                                      >
+                                    </div>
+                                    <span>1m 48s</span>
+                                  </a>
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                  >
+                                    <div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Commenting Code</span>
+                                    </div>
+                                    <span>2m 24s</span>
+                                  </a>
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                  >
+                                    <div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Summary</span>
+                                    </div>
+                                    <span>2m 14s</span>
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+
+                          <!-- Section 3: Variables and Constants -->
+                          <li class="list-group-item px-0">
+                            <a
+                              class="d-flex align-items-center text-inherit text-decoration-none h4 mb-0"
+                              data-bs-toggle="collapse"
+                              href="#section3"
+                              aria-expanded="false"
+                            >
+                              <div class="me-auto">Variables and Constants</div>
+                              <span class="chevron-arrow ms-4"
+                                ><i data-feather="chevron-down"></i
+                              ></span>
+                            </a>
+                            <div id="section3" class="collapse">
+                              <ul class="list-group py-4">
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Introduction</span>
+                                    </div>
+                                    <span>1m 19s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >What Is a Variable?</span
+                                      >
+                                    </div>
+                                    <span>2m 11s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Declaring Variables</span
+                                      >
+                                    </div>
+                                    <span>2m 30s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Using let to Declare Variables</span
+                                      >
+                                    </div>
+                                    <span>3m 28s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Naming Variables</span
+                                      >
+                                    </div>
+                                    <span>3m 14s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Common Errors Using Variables</span
+                                      >
+                                    </div>
+                                    <span>3m 30s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Changing Variable Values</span
+                                      >
+                                    </div>
+                                    <span>2m 4s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Constants</span>
+                                    </div>
+                                    <span>3m 15s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">The var Keyword</span>
+                                    </div>
+                                    <span>2m 20s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Summary</span>
+                                    </div>
+                                    <span>1m 49s</span></a
+                                  >
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+
+                          <!-- Section 4: Program Flow -->
+                          <li class="list-group-item px-0">
+                            <a
+                              class="d-flex align-items-center text-inherit text-decoration-none h4 mb-0"
+                              data-bs-toggle="collapse"
+                              href="#section4"
+                              aria-expanded="false"
+                            >
+                              <div class="me-auto">Program Flow</div>
+                              <span class="chevron-arrow ms-4"
+                                ><i data-feather="chevron-down"></i
+                              ></span>
+                            </a>
+                            <div id="section4" class="collapse">
+                              <ul class="list-group py-4">
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Introduction</span>
+                                    </div>
+                                    <span>1m 52s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Clip Watched</span>
+                                    </div>
+                                    <span>4m 27s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Conditionals Using if()</span
+                                      >
+                                    </div>
+                                    <span>4m 25s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Truthy and Falsy</span
+                                      >
+                                    </div>
+                                    <span>3m 30s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">if ... else</span>
+                                    </div>
+                                    <span>3m 30s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Comparing === and ==</span
+                                      >
+                                    </div>
+                                    <span>1m 52s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >The Ternary Operator</span
+                                      >
+                                    </div>
+                                    <span>2m 47s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Block Scope Using let</span
+                                      >
+                                    </div>
+                                    <span>2m 21s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Looping with for()</span
+                                      >
+                                    </div>
+                                    <span>5m 30s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Looping with do ... while()</span
+                                      >
+                                    </div>
+                                    <span>1m 58s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Summary</span>
+                                    </div>
+                                    <span>2m 21s</span></a
+                                  >
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+
+                          <!-- Section 5: Functions -->
+                          <li class="list-group-item px-0">
+                            <a
+                              class="d-flex align-items-center text-inherit text-decoration-none h4 mb-0"
+                              data-bs-toggle="collapse"
+                              href="#section5"
+                              aria-expanded="false"
+                            >
+                              <div class="me-auto">Functions</div>
+                              <span class="chevron-arrow ms-4"
+                                ><i data-feather="chevron-down"></i
+                              ></span>
+                            </a>
+                            <div id="section5" class="collapse">
+                              <ul class="list-group py-4">
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Introduction</span>
+                                    </div>
+                                    <span>1m 52s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Function Basics</span>
+                                    </div>
+                                    <span>2m 46s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Function Expressions</span
+                                      >
+                                    </div>
+                                    <span>2m 32s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Passing Information to Functions</span
+                                      >
+                                    </div>
+                                    <span>3m 19s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Function Return Values</span
+                                      >
+                                    </div>
+                                    <span>3m 13s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Function Scope</span>
+                                    </div>
+                                    <span>4m 20s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Using Functions to Modify Web
+                                        Pages</span
+                                      >
+                                    </div>
+                                    <span>3m 42s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Summary</span>
+                                    </div>
+                                    <span>2m 3s</span></a
+                                  >
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+
+                          <!-- Section 6: Objects and the DOM -->
+                          <li class="list-group-item px-0">
+                            <a
+                              class="d-flex align-items-center text-inherit text-decoration-none h4 mb-0"
+                              data-bs-toggle="collapse"
+                              href="#section6"
+                              aria-expanded="false"
+                            >
+                              <div class="me-auto">Objects and the DOM</div>
+                              <span class="chevron-arrow ms-4"
+                                ><i data-feather="chevron-down"></i
+                              ></span>
+                            </a>
+                            <div id="section6" class="collapse">
+                              <ul class="list-group py-4">
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Introduction</span>
+                                    </div>
+                                    <span>1m 48s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Object Properties</span
+                                      >
+                                    </div>
+                                    <span>4m 28s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Object Methods</span>
+                                    </div>
+                                    <span>3m 3s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Passing Objects to Functions</span
+                                      >
+                                    </div>
+                                    <span>3m 27s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Standard Built-in Objects</span
+                                      >
+                                    </div>
+                                    <span>6m 55s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >The Document Object Model (DOM)</span
+                                      >
+                                    </div>
+                                    <span>3m 29s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Styling DOM Elements</span
+                                      >
+                                    </div>
+                                    <span>2m 42s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Detecting Button Clicks</span
+                                      >
+                                    </div>
+                                    <span>2m 3s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Showing and Hiding DOM Elements</span
+                                      >
+                                    </div>
+                                    <span>4m 37s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Summary</span>
+                                    </div>
+                                    <span>2m 47s</span></a
+                                  >
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+
+                          <!-- Section 7: Arrays -->
+                          <li class="list-group-item px-0">
+                            <a
+                              class="d-flex align-items-center text-inherit text-decoration-none h4 mb-0"
+                              data-bs-toggle="collapse"
+                              href="#section7"
+                              aria-expanded="false"
+                            >
+                              <div class="me-auto">Arrays</div>
+                              <span class="chevron-arrow ms-4"
+                                ><i data-feather="chevron-down"></i
+                              ></span>
+                            </a>
+                            <div id="section7" class="collapse">
+                              <ul class="list-group py-4">
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Introduction</span>
+                                    </div>
+                                    <span>1m 48s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Creating and Initializing Arrays</span
+                                      >
+                                    </div>
+                                    <span>4m 7s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Accessing Array Items</span
+                                      >
+                                    </div>
+                                    <span>2m 4s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Manipulating Arrays</span
+                                      >
+                                    </div>
+                                    <span>4m 3s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >slice() and splice()</span
+                                      >
+                                    </div>
+                                    <span>5m 54s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Array Searching and Looping</span
+                                      >
+                                    </div>
+                                    <span>7m 32s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Arrays in the DOM</span
+                                      >
+                                    </div>
+                                    <span>4m 11s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Summary</span>
+                                    </div>
+                                    <span>2m 28s</span></a
+                                  >
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+
+                          <!-- Section 8: Scope and Hoisting -->
+                          <li class="list-group-item px-0">
+                            <a
+                              class="d-flex align-items-center text-inherit text-decoration-none h4 mb-0"
+                              data-bs-toggle="collapse"
+                              href="#section8"
+                              aria-expanded="false"
+                            >
+                              <div class="me-auto">Scope and Hoisting</div>
+                              <span class="chevron-arrow ms-4"
+                                ><i data-feather="chevron-down"></i
+                              ></span>
+                            </a>
+                            <div id="section8" class="collapse">
+                              <ul class="list-group py-4">
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Introduction</span>
+                                    </div>
+                                    <span>1m 20s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Global Scope</span>
+                                    </div>
+                                    <span>4m 7s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Clip Watched</span>
+                                    </div>
+                                    <span>3m 14s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Function Scope</span>
+                                    </div>
+                                    <span>3m 45s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Var and Hoisting</span
+                                      >
+                                    </div>
+                                    <span>2m 21s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5"
+                                        >Undeclared Variables and Strict
+                                        Mode</span
+                                      >
+                                    </div>
+                                    <span>2m 16s</span></a
+                                  >
+                                </li>
+                                <li
+                                  class="list-group-item px-0 py-1 border-0 disabled"
+                                  tabindex="-1"
+                                  aria-disabled="true"
+                                >
+                                  <a
+                                    class="d-flex justify-content-between align-items-center text-inherit text-decoration-none"
+                                    href="#"
+                                    ><div class="text-truncate">
+                                      <span
+                                        class="icon-shape bg-light rounded-circle me-2"
+                                        ><i data-feather="lock"></i></span
+                                      ><span class="fs-5">Summary</span>
+                                    </div>
+                                    <span>1m 33s</span></a
+                                  >
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+                          <!-- Section 9 -->
+                          <li class="list-group-item px-0">
+                            <a
+                              class="d-flex align-items-center text-inherit text-decoration-none h4 mb-0"
+                              data-bs-toggle="collapse"
+                              href="#section9"
+                              aria-expanded="false"
+                            >
+                              <div class="me-auto">Summary</div>
+                              <span class="chevron-arrow ms-4"
+                                ><i data-feather="chevron-down"></i
+                              ></span>
+                            </a>
+                            <div id="section9" class="collapse">
+                              <p class="py-4 mb-0">
+                                Lorem ipsum dolor sit, amet consectetur
+                                adipisicing elit. Error modi praesentium dicta
+                                aliquam inventore, provident architecto quae,
+                                debitis nam aspernatur vero ducimus commodi
+                                ratione, ut quis incidunt reiciendis a porro.
+                              </p>
+                            </div>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <!-- DESCRIPTION TAB -->
+                    <div
+                      class="tab-pane fade pb-4 p-4"
+                      id="description"
+                      role="tabpanel"
+                    >
+                      <div class="mb-4">
+                        <h3 class="mb-2">Course Descriptions</h3>
+                        <p>
+                          If you're learning to program for the first time, or
+                          if you're coming from a different language, this
+                          course, JavaScript: Getting Started, will give you the
+                          basics for coding in JavaScript. First, you'll
+                          discover the types of applications that can be built
+                          with JavaScript, and the platforms they'll run on.
+                        </p>
+                        <p>
+                          Next, you'll explore the basics of the language,
+                          giving plenty of examples. Lastly, you'll put your
+                          JavaScript knowledge to work and modify a modern,
+                          responsive web page. When you're finished with this
+                          course, you'll have the skills and knowledge in
+                          JavaScript to create simple programs, create simple
+                          web applications, and modify web pages.
+                        </p>
+                      </div>
+                      <h4 class="mb-3">What you'll learn</h4>
+                      <div class="mb-3 row">
+                        <div class="col-lg-6 col-md-6 col-sm-12">
+                          <div class="list-unstyled">
+                            <div class="d-flex mb-2">
+                              <i
+                                class="far fa-check-circle text-success me-2 mt-1"
+                              ></i
+                              ><span
+                                >Recognize the importance of understanding your
+                                objectives when addressing an audience.</span
+                              >
+                            </div>
+                            <div class="d-flex mb-2">
+                              <i
+                                class="far fa-check-circle text-success me-2 mt-1"
+                              ></i
+                              ><span
+                                >Identify the fundaments of composing a
+                                successful close.</span
+                              >
+                            </div>
+                            <div class="d-flex mb-2">
+                              <i
+                                class="far fa-check-circle text-success me-2 mt-1"
+                              ></i
+                              ><span
+                                >Explore how to connect with your audience
+                                through crafting compelling stories.</span
+                              >
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-lg-6 col-md-6 col-sm-12">
+                          <div class="list-unstyled">
+                            <div class="d-flex mb-2">
+                              <i
+                                class="far fa-check-circle text-success me-2 mt-1"
+                              ></i
+                              ><span
+                                >Examine ways to connect with your audience by
+                                personalizing your content.</span
+                              >
+                            </div>
+                            <div class="d-flex mb-2">
+                              <i
+                                class="far fa-check-circle text-success me-2 mt-1"
+                              ></i
+                              ><span
+                                >Break down the best ways to exude executive
+                                presence.</span
+                              >
+                            </div>
+                            <div class="d-flex mb-2">
+                              <i
+                                class="far fa-check-circle text-success me-2 mt-1"
+                              ></i
+                              ><span
+                                >Explore how to communicate the unknown in an
+                                impromptu communication.</span
+                              >
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- REVIEWS TAB -->
+                    <div class="tab-pane fade p-4" id="reviews" role="tabpanel">
+                      <div class="mb-3">
+                        <h3 class="mb-4">How students rated this course</h3>
+                        <div class="align-items-center row">
+                          <div class="text-center col-auto">
+                            <h3 class="display-2 fw-bold">4.12</h3>
+                            <span class="text-warning">
+                              <i class="bi bi-star-fill"></i>
+                              <i class="bi bi-star-fill"></i>
+                              <i class="bi bi-star-fill"></i>
+                              <i class="bi bi-star-fill"></i>
+                              <i class="bi bi-star-half"></i>
+                            </span>
+                            <p class="mb-0 fs-6">(Based on 50 reviews)</p>
+                          </div>
+                          <div class="pt-3 col">
+                            <div class="mb-3 progress" style="height: 6px">
+                              <div
+                                class="progress-bar bg-warning"
+                                role="progressbar"
+                                style="width: 48%"
+                              ></div>
+                            </div>
+                            <div class="mb-3 progress" style="height: 6px">
+                              <div
+                                class="progress-bar bg-warning"
+                                role="progressbar"
+                                style="width: 32%"
+                              ></div>
+                            </div>
+                            <div class="mb-3 progress" style="height: 6px">
+                              <div
+                                class="progress-bar bg-warning"
+                                role="progressbar"
+                                style="width: 10%"
+                              ></div>
+                            </div>
+                            <div class="mb-3 progress" style="height: 6px">
+                              <div
+                                class="progress-bar bg-warning"
+                                role="progressbar"
+                                style="width: 4%"
+                              ></div>
+                            </div>
+                            <div class="mb-3 progress" style="height: 6px">
+                              <div
+                                class="progress-bar bg-warning"
+                                role="progressbar"
+                                style="width: 6%"
+                              ></div>
+                            </div>
+                          </div>
+                          <div class="col-md-auto col-6">
+                            <div>
+                              <span class="text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                              </span>
+                              <span class="ms-3">48%</span>
+                            </div>
+                            <div>
+                              <span class="text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                              </span>
+                              <span class="ms-3">32%</span>
+                            </div>
+                            <div>
+                              <span class="text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                              </span>
+                              <span class="ms-3">10%</span>
+                            </div>
+                            <div>
+                              <span class="text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                              </span>
+                              <span class="ms-3">4%</span>
+                            </div>
+                            <div>
+                              <span class="text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                              </span>
+                              <span class="ms-3">6%</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <hr class="my-5" />
+                      <!-- Review items -->
+                      <div class="d-flex border-bottom pb-4 mb-4">
+                        <img
+                          src="assets/instructors/miston_wilson.jpg"
+                          alt=""
+                          class="rounded-circle avatar-lg"
+                          style="width: 50px; height: 50px; object-fit: cover"
+                        />
+                        <div class="ms-3">
+                          <h4 class="mb-1">
+                            Max Hawkins
+                            <span class="ms-1 fs-6 text-muted">2 days ago</span>
+                          </h4>
+                          <div class="text-warning">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                          </div>
+                          <p>
+                            Lectures were at a really good pace and I never felt
+                            lost. The instructor was well informed and allowed
+                            me to learn and navigate JavaScript easily.
+                          </p>
+                          <div class="d-lg-flex">
+                            <p class="mb-0">Was this review helpful?</p>
+                            <a class="btn btn-xs btn-primary ms-lg-3" href="#"
+                              >Yes</a
+                            >
+                            <a
+                              class="btn btn-xs btn-outline-secondary ms-1"
+                              href="#"
+                              >No</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                      <div class="d-flex border-bottom pb-4 mb-4">
+                        <img
+                          src="assets/instructors/jenny_wilson.jpg"
+                          alt=""
+                          class="rounded-circle avatar-lg"
+                          style="width: 50px; height: 50px; object-fit: cover"
+                        />
+                        <div class="ms-3">
+                          <h4 class="mb-1">
+                            Arthur Williamson
+                            <span class="ms-1 fs-6 text-muted">3 days ago</span>
+                          </h4>
+                          <div class="text-warning">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                          </div>
+                          <p>
+                            Its pretty good. Just a reminder that there are also
+                            students with Windows. Thank you!
+                          </p>
+                          <div class="d-lg-flex">
+                            <p class="mb-0">Was this review helpful?</p>
+                            <a class="btn btn-xs btn-primary ms-lg-3" href="#"
+                              >Yes</a
+                            >
+                            <a
+                              class="btn btn-xs btn-outline-secondary ms-1"
+                              href="#"
+                              >No</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                      <div class="d-flex border-bottom pb-4 mb-4">
+                        <img
+                          src="assets/instructors/sina_ray.jpg"
+                          alt=""
+                          class="rounded-circle avatar-lg"
+                          style="width: 50px; height: 50px; object-fit: cover"
+                        />
+                        <div class="ms-3">
+                          <h4 class="mb-1">
+                            Sina Ray
+                            <span class="ms-1 fs-6 text-muted">4 days ago</span>
+                          </h4>
+                          <div class="text-warning">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                          </div>
+                          <p>
+                            Great course for learning JavaScript. The voice of
+                            the instructor was very clear and easy to
+                            understand.
+                          </p>
+                          <div class="d-lg-flex">
+                            <p class="mb-0">Was this review helpful?</p>
+                            <a class="btn btn-xs btn-primary ms-lg-3" href="#"
+                              >Yes</a
+                            >
+                            <a
+                              class="btn btn-xs btn-outline-secondary ms-1"
+                              href="#"
+                              >No</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                      <div class="d-flex pb-4 mb-4">
+                        <img
+                          src="assets/instructors/april_nomes.jpg"
+                          alt=""
+                          class="rounded-circle avatar-lg"
+                          style="width: 50px; height: 50px; object-fit: cover"
+                        />
+                        <div class="ms-3">
+                          <h4 class="mb-1">
+                            Bessie Pena
+                            <span class="ms-1 fs-6 text-muted">5 days ago</span>
+                          </h4>
+                          <div class="text-warning">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                          </div>
+                          <p>
+                            I have really enjoyed this class and learned a lot,
+                            found it very inspiring and helpful, thank you!
+                          </p>
+                          <div class="d-lg-flex">
+                            <p class="mb-0">Was this review helpful?</p>
+                            <a class="btn btn-xs btn-primary ms-lg-3" href="#"
+                              >Yes</a
+                            >
+                            <a
+                              class="btn btn-xs btn-outline-secondary ms-1"
+                              href="#"
+                              >No</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- TRANSCRIPT TAB -->
+                    <div
+                      class="tab-pane fade pb-4 p-4"
+                      id="transcript"
+                      role="tabpanel"
+                    >
+                      <h3 class="mb-3">
+                        Transcript from the "Introduction" Lesson
+                      </h3>
+                      <div class="mb-4">
+                        <h4>
+                          Course Overview
+                          <a class="text-primary ms-2 h4" href="#"
+                            >[00:00:00]</a
+                          >
+                        </h4>
+                        <p>
+                          My name is John Deo and I work as human duct tape at
+                          Gatsby, that means that I do a lot of different
+                          things. Everything from dev roll to writing content to
+                          writing code. And I used to work as an architect at
+                          IBM. I live in Portland, Oregon.
+                        </p>
+                      </div>
+                      <div class="mb-4">
+                        <h4>
+                          Introduction
+                          <a class="text-primary ms-2 h4" href="#"
+                            >[00:00:16]</a
+                          >
+                        </h4>
+                        <p>
+                          We'll dive into GraphQL, the fundamentals of GraphQL.
+                          We're only gonna use the pieces of it that we need to
+                          build in Gatsby. We're also gonna get into MDX. MDX is
+                          a way to write React components in your markdown.
+                        </p>
+                      </div>
+                      <div class="mb-4">
+                        <h4>
+                          Why Take This Course?
+                          <a class="text-primary ms-2 h4" href="#"
+                            >[00:00:37]</a
+                          >
+                        </h4>
+                        <p>
+                          We'll dive into GraphQL, the fundamentals of GraphQL.
+                          We're not gonna be doing a deep dive into what GraphQL
+                          is or the language specifics. We're also gonna get
+                          into MDX.
+                        </p>
+                      </div>
+                      <div class="mb-4">
+                        <h4>
+                          A Look at the Demo Application
+                          <a class="text-primary ms-2 h4" href="#"
+                            >[00:00:54]</a
+                          >
+                        </h4>
+                        <p>
+                          We'll dive into GraphQL, the fundamentals of GraphQL.
+                          We're only gonna use the pieces of it that we need to
+                          build in Gatsby. We're not gonna be doing a deep dive
+                          into the language specifics. MDX is a way to write
+                          React components in your markdown.
+                        </p>
+                      </div>
+                      <div class="mb-4">
+                        <h4>
+                          Summary
+                          <a class="text-primary ms-2 h4" href="#"
+                            >[00:01:31]</a
+                          >
+                        </h4>
+                        <p>
+                          We'll dive into GraphQL, the fundamentals of GraphQL.
+                          We're only gonna use the pieces of it that we need to
+                          build in Gatsby. MDX is a way to write React
+                          components in your markdown.
+                        </p>
+                      </div>
+                    </div>
+
+                    <!-- FAQ TAB -->
+                    <div
+                      class="tab-pane fade pb-4 p-4"
+                      id="faq"
+                      role="tabpanel"
+                    >
+                      <h3 class="mb-3">Course - Frequently Asked Questions</h3>
+                      <div class="mb-4">
+                        <h4>How does this course help me design a layout?</h4>
+                        <p>
+                          My name is Jason Woo and I work as human duct tape at
+                          Gatsby, that means that I do a lot of different
+                          things. Everything from dev roll to writing content to
+                          writing code. And I used to work as an architect at
+                          IBM. I live in Portland, Oregon.
+                        </p>
+                      </div>
+                      <div class="mb-4">
+                        <h4>What is the importance of this course?</h4>
+                        <p>
+                          We'll dive into GraphQL, the fundamentals of GraphQL.
+                          We're only gonna use the pieces of it that we need to
+                          build in Gatsby. We're not gonna be doing a deep dive
+                          into what GraphQL is or the language specifics. We're
+                          also gonna get into MDX.
+                        </p>
+                      </div>
+                      <div class="mb-4">
+                        <h4>Why Take This Course?</h4>
+                        <p>
+                          We'll dive into GraphQL, the fundamentals of GraphQL.
+                          We're only gonna use the pieces of it that we need to
+                          build in Gatsby. We're not gonna be doing a deep dive
+                          into what GraphQL is or the language specifics. We're
+                          also gonna get into MDX.
+                        </p>
+                      </div>
+                      <div class="mb-4">
+                        <h4>
+                          Is able to create an application after this course?
+                        </h4>
+                        <p>
+                          We'll dive into GraphQL, the fundamentals of GraphQL.
+                          We're only gonna use the pieces of it that we need to
+                          build in Gatsby. We're not gonna be doing a deep dive
+                          into what GraphQL is. MDX is a way to write React
+                          components in your markdown.
+                        </p>
+                      </div>
+                    </div>
+                    <!-- /faq tab -->
+                  </div>
+                  <!-- /tab-content -->
+                </div>
+                <!-- /card-body -->
+              </div>
+            </div>
+
+            <!-- Right Sidebar -->
+            <div class="col-lg-4 col-sm-12 right-col">
+              <!-- Pricing Card -->
+              <div class="card mb-4">
+                <div class="p-1">
+                  <div
+                    class="d-flex justify-content-center align-items-center py-4 border-white border rounded-3 bg-cover"
+                    style="
+                      background: url(&quot;assets/courses/javascript.jpg&quot;)
+                        center top/cover no-repeat;
+                      min-height: 200px;
+                    "
+                  >
+                    <a
+                      class="icon-shape rounded-circle btn-play icon-xl text-decoration-none bg-white d-flex align-items-center justify-content-center"
+                      href="#"
+                      style="width: 56px; height: 56px"
+                    >
+                      <i data-feather="play"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="mb-3">
+                    <span class="text-dark fw-bold h3 me-2">$600</span>
+                    <del class="fs-6 text-muted">$750</del>
+                  </div>
+                  <div class="d-grid gap-2">
+                    <a class="btn text-light btn-primary-custom" href="#"
+                      >Start Free Month</a
+                    >
+                    <a class="btn btn-outline" href="#">Get Full Access</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- What's Included Card -->
+              <div class="card mb-4">
+                <div class="card-header">
+                  <h4 class="mb-0">What's included</h4>
+                </div>
+                <div class="p-0 card-body">
+                  <div class="list-group list-group-flush">
+                    <div class="list-group-item">
+                      <i
+                        data-feather="play-circle"
+                        class="me-2 text-primary"
+                        style="width: 16px; height: 16px"
+                      ></i
+                      >12 hours video
+                    </div>
+                    <div class="list-group-item">
+                      <i
+                        data-feather="award"
+                        class="me-2 text-success"
+                        style="width: 16px; height: 16px"
+                      ></i
+                      >Certificate
+                    </div>
+                    <div class="list-group-item">
+                      <i
+                        data-feather="calendar"
+                        class="me-2 text-info"
+                        style="width: 16px; height: 16px"
+                      ></i
+                      >12 Articles
+                    </div>
+                    <div class="list-group-item">
+                      <i
+                        data-feather="video"
+                        class="me-2 text-secondary"
+                        style="width: 16px; height: 16px"
+                      ></i
+                      >Watch Offline
+                    </div>
+                    <div class="list-group-item bg-transparent">
+                      <i
+                        data-feather="clock"
+                        class="me-2 text-warning"
+                        style="width: 16px; height: 16px"
+                      ></i
+                      >Lifetime access
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Instructor Card -->
+              <div class="card">
+                <div class="card-body">
+                  <div class="d-flex align-items-center">
+                    <div class="position-relative d-inline-block">
+                      <img
+                        src="assets/instructors/jenny_wilson.jpg"
+                        alt="Jenny Wilson"
+                        class="rounded-circle"
+                        style="width: 80px; height: 80px; object-fit: cover"
+                      />
+                      <span class="verification_badge"
+                        ><img
+                          src="assets/blue_tick.svg"
+                          alt="verification tick"
+                      /></span>
+                    </div>
+                    <div class="ms-4">
+                      <h4 class="mb-0">Jenny Wilson</h4>
+                      <p class="mb-1 fs-6">Front-end Developer, Designer</p>
+                      <span class="fs-6">
+                        <span class="text-warning">4.5</span>
+                        <span class="ms-1">Instructor Rating</span>
+                      </span>
+                    </div>
+                  </div>
+                  <div class="border-top mt-3 border-bottom mb-3 row g-0">
+                    <div class="col">
+                      <div class="ps-2 py-3">
+                        <h5 class="mb-0">11,604</h5>
+                        <span>Students</span>
+                      </div>
+                    </div>
+                    <div class="border-start col">
+                      <div class="ps-3 py-3">
+                        <h5 class="mb-0">32</h5>
+                        <span>Courses</span>
+                      </div>
+                    </div>
+                    <div class="border-start col">
+                      <div class="ps-3 py-3">
+                        <h5 class="mb-0">12,230</h5>
+                        <span>Reviews</span>
+                      </div>
+                    </div>
+                  </div>
+                  <p>
+                    I am an Innovation designer focussing on UX/UI based in
+                    Berlin. As a creative resident at Figma I explored the city
+                    of the future and how new technologies change the way we
+                    design.
+                  </p>
+                  <a class="btn btn-outline-secondary btn-sm" href="#"
+                    >View Details</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- /row -->
+        </div>
+        <!-- /container -->
+      </section>
+
+      <!-- Related Courses -->
+      <section class="pt-3 pb-3">
+        <div class="container">
+          <!-- Heading -->
+          <div class="row mb-4 align-items-center">
+            <div class="col">
+              <h2 class="mb-0">Related Courses</h2>
+            </div>
+          </div>
+
+          <!-- Related courses cards -->
+          <div class="row">
+            <!-- Card 1 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card card-hover mb-4">
+                <a href="/">
+                  <img
+                    src="assets/courses/javascript.jpg"
+                    class="card-img-top rounded-top-md"
+                    alt="JavaScript Course"
+                  />
+                </a>
+                <div class="card-body">
+                  <h3 class="h4 mb-2 text-truncate-line-2">
+                    <a
+                      class="text-inherit card-title text-decoration-none"
+                      href="/"
+                    >
+                      A Complete Beginner's Guide to JavaScript
+                    </a>
+                  </h3>
+                  <ul class="mb-3 list-inline">
+                    <li class="list-inline-item">
+                      <i class="far fa-clock me-1"></i>4h 10m
+                    </li>
+                    <li class="list-inline-item">
+                      <span class="badge bg-primary">
+                        <i class="bi bi-bar-chart-fill me-1"></i>
+                        Advance
+                      </span>
+                    </li>
+                  </ul>
+                  <div class="d-flex align-items-center gap-2">
+                    <div class="text-warning">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-half"></i>
+                      <i class="bi bi-star"></i>
+                    </div>
+                    <span class="fw-semibold">3.5</span>
+                    <span class="text-muted small">(7,500)</span>
+                  </div>
+                </div>
+                <!-- card footer -->
+                <div class="card-footer mt-4">
+                  <div class="row align-items-center g-0">
+                    <div class="col-auto">
+                      <img
+                        src="assets/instructors/jenny_wilson.jpg"
+                        class="rounded-circle avatar-xs"
+                        alt="instructor"
+                      />
+                    </div>
+                    <div class="col ms-2"><span>Jenny Wilson</span></div>
+                    <div class="col-auto">
+                      <a href="/" class="text-decoration-none">
+                        <i class="far fa-bookmark text-brand"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card card-hover mb-4">
+                <a href="/"
+                  ><img
+                    src="assets/courses/javascript.jpg"
+                    class="card-img-top rounded-top-md"
+                    alt="JavaScript Course"
+                /></a>
+                <div class="card-body">
+                  <h3 class="h4 mb-2 text-truncate-line-2">
+                    <a
+                      class="text-inherit card-title text-decoration-none"
+                      href="/"
+                      >Applying JavaScript and using the console.</a
+                    >
+                  </h3>
+                  <ul class="mb-3 list-inline">
+                    <li class="list-inline-item">
+                      <i class="far fa-clock me-1"></i>2h 46m
+                    </li>
+                    <li class="list-inline-item">
+                      <span class="badge bg-primary">
+                        <i class="bi bi-bar-chart-fill me-1"></i>
+                        Beginner
+                      </span>
+                    </li>
+                  </ul>
+                  <div class="d-flex align-items-center gap-2">
+                    <div class="text-warning">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-half"></i>
+                      <i class="bi bi-star"></i>
+                      <i class="bi bi-star"></i>
+                    </div>
+                    <span class="fw-semibold">2.5</span>
+                    <span class="text-muted small">(19,500)</span>
+                  </div>
+                </div>
+                <div class="card-footer mt-4">
+                  <div class="row align-items-center g-0">
+                    <div class="col-auto">
+                      <img
+                        src="assets/instructors/april_nomes.jpg"
+                        class="rounded-circle avatar-xs"
+                        alt="instructor"
+                      />
+                    </div>
+                    <div class="col ms-2"><span>Guy Hawkins</span></div>
+                    <div class="col-auto">
+                      <a href="/" class="text-decoration-none">
+                        <i class="far fa-bookmark" style="color: #754ffe"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card card-hover mb-4">
+                <a href="/"
+                  ><img
+                    src="assets/courses/javascript.jpg"
+                    class="card-img-top rounded-top-md"
+                    alt="JavaScript Course"
+                /></a>
+                <div class="card-body">
+                  <h3 class="h4 mb-2 text-truncate-line-2">
+                    <a
+                      class="text-inherit card-title text-decoration-none"
+                      href="/"
+                      >Creating a Custom Event in JavaScript</a
+                    >
+                  </h3>
+                  <ul class="mb-3 list-inline">
+                    <li class="list-inline-item">
+                      <i class="far fa-clock me-1"></i>2h 46m
+                    </li>
+                    <li class="list-inline-item">
+                      <span class="badge bg-primary">
+                        <i class="bi bi-bar-chart-fill me-1"></i>
+                        Beginner
+                      </span>
+                    </li>
+                  </ul>
+                  <div class="d-flex align-items-center gap-2">
+                    <div class="text-warning">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-half"></i>
+                    </div>
+                    <span class="fw-semibold">4.5</span>
+                    <span class="text-muted small">(9,300)</span>
+                  </div>
+                </div>
+                <div class="card-footer mt-4">
+                  <div class="row align-items-center g-0">
+                    <div class="col-auto">
+                      <img
+                        src="assets/instructors/sina_ray.jpg"
+                        class="rounded-circle avatar-xs"
+                        alt="instructor"
+                      />
+                    </div>
+                    <div class="col ms-2"><span>Sina Ray</span></div>
+                    <div class="col-auto">
+                      <a href="/" class="text-decoration-none">
+                        <i class="far fa-bookmark" style="color: #754ffe"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card card-hover mb-4">
+                <a href="/"
+                  ><img
+                    src="assets/courses/javascript.jpg"
+                    class="card-img-top rounded-top-md"
+                    alt="JavaScript Course"
+                /></a>
+                <div class="card-body">
+                  <h3 class="h4 mb-2 text-truncate-line-2">
+                    <a
+                      class="text-inherit card-title text-decoration-none"
+                      href="/"
+                      >Modern JavaScript Beginner Tutorial - Simple</a
+                    >
+                  </h3>
+                  <ul class="mb-3 list-inline">
+                    <li class="list-inline-item">
+                      <i class="far fa-clock me-1"></i>2h 46m
+                    </li>
+                    <li class="list-inline-item">
+                      <span class="badge bg-primary">
+                        <i class="bi bi-bar-chart-fill me-1"></i>
+                        Beginner
+                      </span>
+                    </li>
+                  </ul>
+                  <div class="d-flex align-items-center gap-2">
+                    <div class="text-warning">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-half"></i>
+                    </div>
+                    <span class="fw-semibold">4.5</span>
+                    <span class="text-muted small">(7,800)</span>
+                  </div>
+                </div>
+                <div class="card-footer mt-4">
+                  <div class="row align-items-center g-0">
+                    <div class="col-auto">
+                      <img
+                        src="assets/instructors/miston_wilson.jpg"
+                        class="rounded-circle avatar-xs"
+                        alt="instructor"
+                      />
+                    </div>
+                    <div class="col ms-2"><span>Miston Wilson</span></div>
+                    <div class="col-auto">
+                      <a href="/" class="text-decoration-none">
+                        <i class="far fa-bookmark" style="color: #754ffe"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-transparent">
+      <div class="container">
+        <div class="row align-items-center g-3 border-top">
+          <!-- Copyright -->
+          <div class="col-12 col-md-6 text-center text-md-start">
+            <small class="text-muted">© 2026 Geeks. All Rights Reserved.</small>
+          </div>
+
+          <!-- Footer Links -->
+          <div class="col-12 col-md-6">
+            <nav
+              class="nav justify-content-center justify-content-md-end gap-3"
+            >
+              <a class="nav-link px-2 text-muted" href="/">Privacy</a>
+              <a class="nav-link px-2 text-muted" href="/">Terms</a>
+              <a class="nav-link px-2 text-muted" href="/">Feedback</a>
+              <a class="nav-link px-2 text-muted" href="/">Support</a>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Buy Now Button-->
+    <a
+      id="btn-buy-now"
+      href="#"
+      class="d-flex align-items-center gap-2 text-decoration-none"
+    >
+      <i data-feather="shopping-cart"></i>
+      <span>Buy Now</span>
+    </a>
+
+    <!-- Scroll-progress -->
+    <button id="btn-scroll-top" aria-label="Back to top">
+      <svg id="progress-ring" viewBox="0 0 44 44">
+        <path
+          class="track"
+          d="M 4 4 L 40 4 L 40 40 L 4 40 Z"
+          fill="none"
+          stroke="#e0e0e0"
+          stroke-width="3"
+        />
+        <path
+          class="progress"
+          id="progress-rect"
+          d="M 4 4 L 40 4 L 40 40 L 4 40 Z"
+          fill="none"
+          stroke="#754ffe"
+          stroke-width="3"
+        />
+      </svg>
+      <i data-feather="arrow-up" id="scroll-arrow"></i>
+    </button>
+
+    <!-- Dropdown submenu toggle (mobile) -->
+    <script>
+      document
+        .querySelectorAll(".dropdown-submenu > .dropdown-toggle")
+        .forEach(function (el) {
+          el.addEventListener("click", function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            var submenu = this.nextElementSibling;
+            this.closest("ul")
+              .querySelectorAll(".dropdown-submenu > .dropdown-menu")
+              .forEach(function (m) {
+                if (m !== submenu) m.style.display = "";
+              });
+            submenu.style.display =
+              submenu.style.display === "block" ? "" : "block";
+          });
+        });
+    </script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <!-- Main script -->
+    <script src="scripts/main.js"></script>
+    <script>
+      function updateIndicator() {
+        const scroll = document.querySelector(".nav-lb-tab");
+        const active = scroll.querySelector(".nav-link.active");
+        const ind = document.querySelector(".course-tabs-indicator");
+        if (!active || !ind) return;
+
+        const style = window.getComputedStyle(active);
+        const paddingLeft = parseFloat(style.paddingLeft);
+        const paddingRight = parseFloat(style.paddingRight);
+
+        const left = active.offsetLeft + paddingLeft;
+        const width = active.offsetWidth - paddingLeft - paddingRight;
+
+        console.log("offsetLeft:", active.offsetLeft);
+        console.log("paddingLeft:", paddingLeft);
+        console.log("paddingRight:", paddingRight);
+        console.log("offsetWidth:", active.offsetWidth);
+        console.log("=> ind.left:", left, "ind.width:", width);
+        console.log("offsetParent:", active.offsetParent);
+
+        ind.style.left = left + "px";
+        ind.style.width = width + "px";
+      }
+
+      document
+        .querySelectorAll(".course-tabs .nav-link")
+        .forEach(function (link) {
+          link.addEventListener("shown.bs.tab", updateIndicator);
+        });
+
+      window.addEventListener("load", updateIndicator);
+      window.addEventListener("resize", updateIndicator);
+    </script>
+  </body>
+</html>
